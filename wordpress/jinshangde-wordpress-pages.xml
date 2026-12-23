@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+ xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>Jinshangde website pages</title>
+<link>https://example.com</link>
+<description>Pages for import</description>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<language>en-US</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://example.com</wp:base_site_url>
+<wp:base_blog_url>https://example.com</wp:base_blog_url>
+<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[admin]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+<item>
+<title>Home</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-home</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"style":{"color":{"background":"#15191e","text":"#f4f3ef"},"spacing":{"padding":{"top":"64px","bottom":"64px","left":"32px","right":"32px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="color:#f4f3ef;background-color:#15191e;padding-top:64px;padding-right:32px;padding-bottom:64px;padding-left:32px"><!-- wp:paragraph -->
+<p>MOLD DESIGN · INJECTION MOLDING · CNC MACHINING</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Injection molds and precision CNC parts, from drawing to delivery.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We design and build plastic injection molds, mold your production parts, and machine custom precision components. One team in Chengdu handles drawing review, tooling, machining, finishing and shipment.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Upload a drawing for a quote</a></div>
+<!-- /wp:button -->
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/capabilities/">See capabilities</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: mold workshop with a finished mold open on the bench]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2005</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Founded in Chengdu, Sichuan</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2,000 m²</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Plant in the Longquanyi Economic and Technological Development Zone</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">3 workshops</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Mold making, injection molding and CNC machining</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">One-stop</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>From concept and drawing to mold and finished part</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What we do</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Mold design and making</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Product structure design, design-for-manufacturing review, and in-house injection mold manufacturing.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Injection molding</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Production molding of plastic parts, including ABS/PC housings and waterproof, dust-proof enclosures.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">CNC precision machining</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Custom automation components, jigs and fixtures, and non-standard structural parts, with heat and surface treatment.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/capabilities/">All capabilities</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How an order runs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Send your files.</strong> 3D models and drawings, under NDA if you need one.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Drawing review and quote.</strong> We check manufacturability and quote tooling and parts.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Mold and machining.</strong> Weekly progress photos while your tooling is built.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>First samples.</strong> Measured samples shipped to you for approval.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Production and delivery.</strong> Surface treatment, inspection report and shipment.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Industries we supply</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Automotive</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Smart electronics and sensors</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Cycling and sports equipment</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Medical devices</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Automation and robotics</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Visual inspection systems</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>New energy tooling</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Packaging machinery</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Electronics assembly fixtures</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:group {"style":{"color":{"background":"#15191e","text":"#f4f3ef"},"spacing":{"padding":{"top":"64px","bottom":"64px","left":"32px","right":"32px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="color:#f4f3ef;background-color:#15191e;padding-top:64px;padding-right:32px;padding-bottom:64px;padding-left:32px"><!-- wp:heading -->
+<h2 class="wp-block-heading">Send a drawing. Get a review and a price.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Upload STEP, IGES or PDF drawings. We reply with a manufacturability review and quote within [X] working days.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Request a quote</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>900</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[home]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Capabilities</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-capabilities</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>One team covers every step from concept to finished goods, so you deal with one supplier instead of three.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Product and mold design</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Product structure design, design-for-manufacturing (DFM) review and plastic injection mold design.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[Add CAD software used, mold-flow analysis, typical design lead time]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Injection mold making</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>In-house mold manufacturing for housings, covers, fan blades and small structural parts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[Add maximum mold size, mold steels, cavity counts, typical lead time, mold life]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: mold workshop]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Injection molding</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Production molding of plastic parts: ABS/PC housings, waterproof and dust-proof enclosures, fan blades and small shells, with lightweight and high-strength material options.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[Add number of machines, tonnage range, materials, minimum order]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: injection molding workshop]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">CNC precision machining</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Custom CNC machining of automation precision components, jigs and fixtures, and non-standard structural parts, including aluminum alloy parts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Parts for non-standard automation equipment</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Medical device parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>New energy tooling parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Intelligent equipment and robot parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Visual inspection parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Packaging machinery parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Assembly jigs and fixtures for electronics factories</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>[Add machine types, axes, travel, tightest tolerance, materials]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: CNC machining workshop]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Heat and surface treatment</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Quenching and tempering, anodizing and other finishes, arranged together with your machined parts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[Add full finish list and colors]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Prototypes to volume production</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Samples and short runs to validate a design, then stable volume production from the same team.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Request a quote</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>901</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[capabilities]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Industries</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-industries</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>We support innovative technology companies across many hardware sectors.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Automotive</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Plastic components and tooling for automotive suppliers.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Smart electronics</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Housings, sensor enclosures and electronic module shells.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Cycling and sports</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Molded parts for sports and fitness equipment, including cycling trainer components.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Medical devices</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Instrument housings and precision parts for medical device makers.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Automation and robotics</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Precision CNC parts, jigs and fixtures for machine builders.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">New energy and packaging</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Tooling parts for new energy production and packaging machinery.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:paragraph -->
+<p>[Add 2–3 short case studies here: the part, the challenge, lead time and result]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Talk to us about your project</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>902</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[industries]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Quality</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-quality</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Every order ships with an inspection report. First samples come with dimensional data so you can approve before production starts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Certifications</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[Add certificates held, e.g. ISO 9001, with certificate numbers and dates]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Measuring equipment</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[Add CMM, height gauges, optical projectors and other inspection tools]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Confidentiality</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>NDA available before you send files. Customer drawings are shared only with the engineers on your project.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: inspection or measuring room]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>903</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[quality]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>3</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>About</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-about</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">Two companies, one team</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>Chengdu Jinshangde Mould Technology Development Co., Ltd.</strong> was founded in 2005 in the Hangtian Shijia Industrial Park, No. 889 Wenbai Avenue, Chengdu. With a 2,000 m² plant, it is a high-tech enterprise integrating product structure design, plastic mold design and manufacturing, and plastic part production.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Chengdu Jinshangjin Intelligent Technology Co., Ltd.</strong> was established in 2025, after ten years of development, to meet demand for non-standard precision parts in intelligent manufacturing. It specializes in custom CNC machining with supporting surface treatment, offering full-chain service from drawing review to precision machining, surface treatment and delivery.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[ADD REAL PHOTO: factory exterior or team photo]</strong> Replace this line with an Image block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Contact</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No. 889 Wenbai Avenue, Longquanyi District, Chengdu, Sichuan, China<br>Tel / WeChat: +86 139 8009 4019<br>Email: [sales@yourdomain.com]</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>904</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>4</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Get a Quote</title>
+<link></link>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">jsd-import-get-a-quote</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Upload STEP, IGES or PDF drawings and tell us about your project. We reply with a manufacturability review and quote within [X] working days.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>[INSERT FORMINATOR QUOTE FORM HERE]</strong> Create the form in Forminator, then replace this line with its Shortcode block.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fields to include in the form</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Name (required)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Company</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Work email (required)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Service needed: Injection mold / Molded parts / CNC machined parts / Design and DFM review</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Quantity and material</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Project details</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>File upload: STEP, STP, IGES, PDF, ZIP; up to 50 MB</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Checkbox: Send me an NDA to sign before I share files</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Prefer email or phone? Write to [sales@yourdomain.com] or call +86 139 8009 4019.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>905</wp:post_id>
+<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[get-a-quote]]></wp:post_name>
+<wp:status><![CDATA[draft]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>5</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+</channel>
+</rss>

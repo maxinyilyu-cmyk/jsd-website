@@ -59,7 +59,7 @@ home = "\n\n".join([
  h2("Industries we supply"),
  ul(["Automotive","Smart electronics and sensors","Cycling and sports equipment","Medical devices","Automation and robotics","Visual inspection systems","New energy tooling","Packaging machinery","Electronics assembly fixtures"]),
  dark(h2("Send a drawing. Get a review and a price."),
-      p("Upload STEP, IGES or PDF drawings. We reply with a manufacturability review and quote within [X] working days."),
+      p("Upload STEP, IGES or PDF drawings. We reply with a manufacturability review and quote within 24 hours."),
       buttons(("Request a quote","/get-a-quote/")))
 ])
 pages.append(("Home","home",home))
@@ -139,16 +139,16 @@ about = "\n\n".join([
  p("<strong>Chengdu Jinshangjin Intelligent Technology Co., Ltd.</strong> was established in 2025, after ten years of development, to meet demand for non-standard precision parts in intelligent manufacturing. It specializes in custom CNC machining with supporting surface treatment, offering full-chain service from drawing review to precision machining, surface treatment and delivery.", raw=True),
  photo("factory exterior or team photo"),
  h2("Contact"),
- p("No. 889 Wenbai Avenue, Longquanyi District, Chengdu, Sichuan, China<br>Tel / WeChat: +86 139 8009 4019<br>Email: [sales@yourdomain.com]", raw=True)
+ p("No. 889 Wenbai Avenue, Longquanyi District, Chengdu, Sichuan, China<br>Tel / WhatsApp: +1 (619) 495-7474<br>Email: [sales@yourdomain.com]", raw=True)
 ])
 pages.append(("About","about",about))
 
 quote = "\n\n".join([
- p("Upload STEP, IGES or PDF drawings and tell us about your project. We reply with a manufacturability review and quote within [X] working days."),
+ p("Upload STEP, IGES or PDF drawings and tell us about your project. We reply with a manufacturability review and quote within 24 hours."),
  p("<strong>[INSERT FORMINATOR QUOTE FORM HERE]</strong> Create the form in Forminator, then replace this line with its Shortcode block.", raw=True),
  h(3,"Fields to include in the form"),
  ul(["Name (required)","Company","Work email (required)","Service needed: Injection mold / Molded parts / CNC machined parts / Design and DFM review","Quantity and material","Project details","File upload: STEP, STP, IGES, PDF, ZIP; up to 50 MB","Checkbox: Send me an NDA to sign before I share files"]),
- p("Prefer email or phone? Write to [sales@yourdomain.com] or call +86 139 8009 4019.")
+ p("Prefer email or phone? Write to [sales@yourdomain.com] or call +1 (619) 495-7474.")
 ])
 pages.append(("Get a Quote","get-a-quote",quote))
 

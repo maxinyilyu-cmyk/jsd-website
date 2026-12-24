@@ -12,9 +12,9 @@ Website files for Chengdu Jinshangde Mould Technology Development Co., Ltd. and 
 
 ## Still to fill in
 
-Text in **[square brackets]** needs real information from the factory: certifications, machine sizes and tolerances, lead times, quote reply time and the company email address. Each "[REAL PHOTO]" or "[ADD REAL PHOTO]" marks where a real workshop photo goes.
+Text in **[square brackets]** needs real information from the factory: certifications, machine sizes and tonnage, tightest tolerances, lead times, quote reply time and the company email address. Materials, CNC operations and surface finishes were filled in from the product sheets of December 2026. Each "[REAL PHOTO]" or "[ADD REAL PHOTO]" marks where a real workshop photo goes.
 
-Use real photos only. The workshop photos in the original company deck carry a "豆包AI生成" (Doubao AI generated) watermark and should not be shown to customers as the actual factory.
+Use real photos only. Several images in the company materials carry a "豆包AI生成" (Doubao AI generated) watermark, including the CNC product sheets and earlier workshop photos; they should not be shown to customers as the actual factory or actual parts. The CAD renders of fan blades and housings can be used once the factory confirms the customers allow it.
 
 ## Notes
 

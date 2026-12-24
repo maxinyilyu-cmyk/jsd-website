@@ -121,7 +121,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Custom automation components, jigs and fixtures, and non-standard structural parts, with heat and surface treatment.</p>
+<p>Aluminum, steel and stainless steel parts for automation, fixtures and robots, with anodizing and other finishes.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -213,10 +213,10 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>900</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[home]]></wp:post_name>
@@ -255,8 +255,20 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>In-house mold manufacturing for housings, covers, fan blades and small structural parts.</p>
+<p>Our mold workshop builds and maintains the molds that run in our own injection workshop.</p>
 <!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Precision mold development and mold machining</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Tooling and fixture manufacture</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Mold repair and maintenance</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
 
 <!-- wp:paragraph -->
 <p>[Add maximum mold size, mold steels, cavity counts, typical lead time, mold life]</p>
@@ -271,11 +283,57 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Production molding of plastic parts: ABS/PC housings, waterproof and dust-proof enclosures, fan blades and small shells, with lightweight and high-strength material options.</p>
+<p>Multiple injection molding machines for batch production, from small custom runs to stable volume orders. We can also mold with customer-supplied material.</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fan blades and small housings</h3>
+<!-- /wp:heading -->
+
 <!-- wp:paragraph -->
-<p>[Add number of machines, tonnage range, materials, minimum order]</p>
+<p>Precision molded fan blades, impellers and small shells, with complex structures, lightweight designs and high-toughness materials.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Fan components</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Pump body parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Instrument brackets</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Small electronic housings</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Electronic and medical plastic housings</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>ABS/PC housings molded in precision molds, including waterproof and dust-proof structures, made to your drawings.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Instrument housings</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Sensor housings</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Medical device parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Electronic module housings</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>[Add number of machines, tonnage range, minimum order]</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -287,35 +345,90 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Custom CNC machining of automation precision components, jigs and fixtures, and non-standard structural parts, including aluminum alloy parts.</p>
+<p>Custom CNC machining of automation components, jigs and fixtures, and non-standard structural parts, from prototype samples to batch production. Four-axis machining handles complex structures.</p>
 <!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Machining operations</h3>
+<!-- /wp:heading -->
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li>Parts for non-standard automation equipment</li>
+<li>Milling</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Medical device parts</li>
+<li>Drilling and tapping</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>New energy tooling parts</li>
+<li>Precision hole positions</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Intelligent equipment and robot parts</li>
+<li>Chamfering and deburring</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Visual inspection parts</li>
+<li>Laser marking</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Typical parts</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Brackets, bases and connecting plates</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Packaging machinery parts</li>
+<li>Flanges, flange sleeves and bushings</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Assembly jigs and fixtures for electronics factories</li>
+<li>Inspection and assembly fixtures</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Equipment parts and non-standard custom parts</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Where our parts are used</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Non-standard automation equipment</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Jigs and fixtures, including assembly fixtures for electronics factories</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Inspection instruments and visual inspection systems</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Robot parts</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Medical devices, new energy tooling and packaging machinery</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Materials</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>6061 aluminum alloy</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>45 steel (Chinese grade, comparable to AISI 1045)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Stainless steel</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
-<p>[Add machine types, axes, travel, tightest tolerance, materials]</p>
+<p>[Add tightest tolerance and largest part size]</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -327,32 +440,71 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Quenching and tempering, anodizing and other finishes, arranged together with your machined parts.</p>
+<p>Finishes arranged together with your machined parts:</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
-<p>[Add full finish list and colors]</p>
-<!-- /wp:paragraph -->
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Natural aluminum</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Anodizing: silver, black and blue</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Gold passivation</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Bright polishing</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Quenching and tempering for steel parts</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How a CNC order runs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Drawing confirmation</strong></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Quote and sample</strong></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>CNC machining</strong></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Surface treatment</strong></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Dimensional inspection</strong>, with an inspection report on request</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>Shipment and delivery</strong></li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
 
 <!-- wp:heading -->
 <h2 class="wp-block-heading">Prototypes to volume production</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Samples and short runs to validate a design, then stable volume production from the same team.</p>
+<p>Small-batch samples to validate a design, then stable volume production from the same team.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Request a quote</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/get-a-quote/">Send a drawing for a quote</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>901</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[capabilities]]></wp:post_name>
@@ -445,10 +597,10 @@
 <!-- /wp:buttons -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>902</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[industries]]></wp:post_name>
@@ -479,11 +631,15 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Measuring equipment</h2>
+<h2 class="wp-block-heading">Inspection</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>[Add CMM, height gauges, optical projectors and other inspection tools]</p>
+<p>Machined parts go through dimensional inspection before surface treatment and shipment, and inspection reports are available on request.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[Add measuring equipment: CMM, height gauges, optical projectors and so on]</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -499,10 +655,10 @@
 <!-- /wp:paragraph -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>903</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[quality]]></wp:post_name>
@@ -545,10 +701,10 @@
 <!-- /wp:paragraph -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>904</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[about]]></wp:post_name>
@@ -610,10 +766,10 @@
 <!-- /wp:paragraph -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>905</wp:post_id>
-<wp:post_date><![CDATA[2026-12-15 23:30:00]]></wp:post_date>
-<wp:post_date_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_date_gmt>
-<wp:post_modified><![CDATA[2026-12-15 23:30:00]]></wp:post_modified>
-<wp:post_modified_gmt><![CDATA[2026-12-15 23:30:00]]></wp:post_modified_gmt>
+<wp:post_date><![CDATA[2026-12-24 00:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_date_gmt>
+<wp:post_modified><![CDATA[2026-12-24 00:10:00]]></wp:post_modified>
+<wp:post_modified_gmt><![CDATA[2026-12-24 00:10:00]]></wp:post_modified_gmt>
 <wp:comment_status><![CDATA[closed]]></wp:comment_status>
 <wp:ping_status><![CDATA[closed]]></wp:ping_status>
 <wp:post_name><![CDATA[get-a-quote]]></wp:post_name>

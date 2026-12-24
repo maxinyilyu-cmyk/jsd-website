@@ -46,7 +46,7 @@ home = "\n\n".join([
  h2("What we do"),
  cols([h(3,"Mold design and making"),p("Product structure design, design-for-manufacturing review, and in-house injection mold manufacturing.")],
       [h(3,"Injection molding"),p("Production molding of plastic parts, including ABS/PC housings and waterproof, dust-proof enclosures.")],
-      [h(3,"CNC precision machining"),p("Custom automation components, jigs and fixtures, and non-standard structural parts, with heat and surface treatment.")]),
+      [h(3,"CNC precision machining"),p("Aluminum, steel and stainless steel parts for automation, fixtures and robots, with anodizing and other finishes.")]),
  buttons(("All capabilities","/capabilities/")),
  sep(),
  h2("How an order runs"),
@@ -70,24 +70,40 @@ cap = "\n\n".join([
  p("Product structure design, design-for-manufacturing (DFM) review and plastic injection mold design."),
  p("[Add CAD software used, mold-flow analysis, typical design lead time]"),
  h2("Injection mold making"),
- p("In-house mold manufacturing for housings, covers, fan blades and small structural parts."),
+ p("Our mold workshop builds and maintains the molds that run in our own injection workshop."),
+ ul(["Precision mold development and mold machining","Tooling and fixture manufacture","Mold repair and maintenance"]),
  p("[Add maximum mold size, mold steels, cavity counts, typical lead time, mold life]"),
  photo("mold workshop"),
  h2("Injection molding"),
- p("Production molding of plastic parts: ABS/PC housings, waterproof and dust-proof enclosures, fan blades and small shells, with lightweight and high-strength material options."),
- p("[Add number of machines, tonnage range, materials, minimum order]"),
+ p("Multiple injection molding machines for batch production, from small custom runs to stable volume orders. We can also mold with customer-supplied material."),
+ h(3,"Fan blades and small housings"),
+ p("Precision molded fan blades, impellers and small shells, with complex structures, lightweight designs and high-toughness materials."),
+ ul(["Fan components","Pump body parts","Instrument brackets","Small electronic housings"]),
+ h(3,"Electronic and medical plastic housings"),
+ p("ABS/PC housings molded in precision molds, including waterproof and dust-proof structures, made to your drawings."),
+ ul(["Instrument housings","Sensor housings","Medical device parts","Electronic module housings"]),
+ p("[Add number of machines, tonnage range, minimum order]"),
  photo("injection molding workshop"),
  h2("CNC precision machining"),
- p("Custom CNC machining of automation precision components, jigs and fixtures, and non-standard structural parts, including aluminum alloy parts."),
- ul(["Parts for non-standard automation equipment","Medical device parts","New energy tooling parts","Intelligent equipment and robot parts","Visual inspection parts","Packaging machinery parts","Assembly jigs and fixtures for electronics factories"]),
- p("[Add machine types, axes, travel, tightest tolerance, materials]"),
+ p("Custom CNC machining of automation components, jigs and fixtures, and non-standard structural parts, from prototype samples to batch production. Four-axis machining handles complex structures."),
+ h(3,"Machining operations"),
+ ul(["Milling","Drilling and tapping","Precision hole positions","Chamfering and deburring","Laser marking"]),
+ h(3,"Typical parts"),
+ ul(["Brackets, bases and connecting plates","Flanges, flange sleeves and bushings","Inspection and assembly fixtures","Equipment parts and non-standard custom parts"]),
+ h(3,"Where our parts are used"),
+ ul(["Non-standard automation equipment","Jigs and fixtures, including assembly fixtures for electronics factories","Inspection instruments and visual inspection systems","Robot parts","Medical devices, new energy tooling and packaging machinery"]),
+ h(3,"Materials"),
+ ul(["6061 aluminum alloy","45 steel (Chinese grade, comparable to AISI 1045)","Stainless steel"]),
+ p("[Add tightest tolerance and largest part size]"),
  photo("CNC machining workshop"),
  h2("Heat and surface treatment"),
- p("Quenching and tempering, anodizing and other finishes, arranged together with your machined parts."),
- p("[Add full finish list and colors]"),
+ p("Finishes arranged together with your machined parts:"),
+ ul(["Natural aluminum","Anodizing: silver, black and blue","Gold passivation","Bright polishing","Quenching and tempering for steel parts"]),
+ h2("How a CNC order runs"),
+ ol(["<strong>Drawing confirmation</strong>","<strong>Quote and sample</strong>","<strong>CNC machining</strong>","<strong>Surface treatment</strong>","<strong>Dimensional inspection</strong>, with an inspection report on request","<strong>Shipment and delivery</strong>"]),
  h2("Prototypes to volume production"),
- p("Samples and short runs to validate a design, then stable volume production from the same team."),
- buttons(("Request a quote","/get-a-quote/"))
+ p("Small-batch samples to validate a design, then stable volume production from the same team."),
+ buttons(("Send a drawing for a quote","/get-a-quote/"))
 ])
 pages.append(("Capabilities","capabilities",cap))
 
@@ -108,8 +124,9 @@ qual = "\n\n".join([
  p("Every order ships with an inspection report. First samples come with dimensional data so you can approve before production starts."),
  h2("Certifications"),
  p("[Add certificates held, e.g. ISO 9001, with certificate numbers and dates]"),
- h2("Measuring equipment"),
- p("[Add CMM, height gauges, optical projectors and other inspection tools]"),
+ h2("Inspection"),
+ p("Machined parts go through dimensional inspection before surface treatment and shipment, and inspection reports are available on request."),
+ p("[Add measuring equipment: CMM, height gauges, optical projectors and so on]"),
  h2("Confidentiality"),
  p("NDA available before you send files. Customer drawings are shared only with the engineers on your project."),
  photo("inspection or measuring room")
@@ -135,7 +152,7 @@ quote = "\n\n".join([
 ])
 pages.append(("Get a Quote","get-a-quote",quote))
 
-now=datetime.datetime(2026,12,15,23,30,0).strftime("%Y-%m-%d %H:%M:%S")
+now=datetime.datetime(2026,12,24,0,10,0).strftime("%Y-%m-%d %H:%M:%S")
 items=[]
 for i,(title,slug,content) in enumerate(pages):
     assert "]]>" not in content
@@ -184,5 +201,5 @@ xml=f"""<?xml version="1.0" encoding="UTF-8" ?>
 </channel>
 </rss>
 """
-open("/home/claude/wp/jinshangde-wordpress-pages.xml","w",encoding="utf-8").write(xml)
+open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)),"jinshangde-wordpress-pages.xml"),"w",encoding="utf-8").write(xml)
 import xml.dom.minidom as m; m.parseString(xml.encode()); print("ok", len(xml))

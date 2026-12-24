@@ -2,204 +2,198 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Jinshangde homepage</title>
+<title>JSD home</title>
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Instrument+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F4F3EF}
-a{color:#B33A0B}a:hover{color:#8A2C08}
-input,textarea,select{font:inherit}
+body{margin:0;background:#F2EFE8}
+a{color:#B33A0B}a:hover{color:#7A2706}
+.nav a:hover{color:#FF5A1F !important}
+.btn-p:hover{background:#FF7A45 !important}
+.btn-o:hover{background:#F2EFE8 !important;color:#101418 !important}
+.btn-d:hover{background:#101418 !important;color:#F2EFE8 !important}
+.lnk:hover{color:#FF5A1F !important;border-color:#FF5A1F !important}
+.tile:hover{border-color:#FF5A1F !important;transform:translateY(-6px)}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes drift{to{background-position:48px 48px,48px 48px}}
+@keyframes scan{0%,100%{top:10%}50%{top:88%}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes run{from{left:-20%}to{left:100%}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ln{display:block;opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.fade{opacity:0;animation:up .8s .55s cubic-bezier(.2,.7,.2,1) forwards}
+.drift{animation:drift 7s linear infinite}
+.tile,.btn-p,.btn-o,.btn-d,.lnk,svg{transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn-p:hover{transform:translateY(-2px)}.btn-p:hover svg,.tile:hover .arw{transform:translateX(5px)}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}@keyframes bob{50%{transform:translateY(10px)}}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(70px)}to{opacity:1;transform:none}}@keyframes sl{from{opacity:0;transform:translateX(-90px)}to{opacity:1;transform:none}}@keyframes sr{from{opacity:0;transform:translateX(90px)}to{opacity:1;transform:none}}
+.kb{animation:kb 10s ease-out forwards}.bob{animation:bob 1.8s ease-in-out infinite}
+@supports (animation-timeline:view()){.pop,.sl,.sr{animation-timing-function:linear;animation-fill-mode:both;animation-timeline:view();animation-range:entry 5% cover 38%}.pop{animation-name:pop}.sl{animation-name:sl}.sr{animation-name:sr}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.ln,.fade{opacity:1}}
 </style>
 </helmet>
-<div style="font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #15191E; background: #F4F3EF; min-width: 0">
+<div style="font-family: 'Instrument Sans', system-ui, sans-serif; color: #101418; background: #F2EFE8">
 
-<header style="background: #15191E; color: #F4F3EF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="display: flex; align-items: baseline; gap: 10px; color: #F4F3EF; text-decoration: none">
-<span style="font-weight: 700; font-size: 20px; letter-spacing: 0.08em">JINSHANGDE</span>
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9B0B8">CHENGDU · SINCE 2005</span>
+<header style="background: #101418; color: #F2EFE8; border-bottom: 1px solid #2B3138">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE8; text-decoration: none">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: #FF5A1F; color: #101418; font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 15px">JSD</span>
+<span style="font-family: 'Archivo', sans-serif; font-stretch: 112%; font-weight: 800; font-size: 17px; letter-spacing: 0.04em">JSD MANUFACTURING</span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px">
-<a href="#capabilities" style="color: #D9DDE1; text-decoration: none">Capabilities</a>
-<a href="#process" style="color: #D9DDE1; text-decoration: none">Process</a>
-<a href="#industries" style="color: #D9DDE1; text-decoration: none">Industries</a>
-<a href="#quality" style="color: #D9DDE1; text-decoration: none">Quality</a>
-<a href="#about" style="color: #D9DDE1; text-decoration: none">About</a>
-<a href="#quote" style="background: #C2410C; color: #FFFFFF; text-decoration: none; padding: 12px 20px; font-weight: 600; border-radius: 4px">Get a quote</a>
+<nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="Main.dc.html" style="color: #FF5A1F; text-decoration: none">Home</a>
+<a href="Capabilities.dc.html" style="color: #D3D7DC; text-decoration: none">Capabilities</a>
+<a href="Products.dc.html" style="color: #D3D7DC; text-decoration: none">Products</a>
+<a href="About.dc.html" style="color: #D3D7DC; text-decoration: none">About</a>
+<a href="Main.dc.html#contact" style="color: #D3D7DC; text-decoration: none">Contact</a>
+<a class="btn-p" href="Quote.dc.html" style="display: inline-flex; align-items: center; gap: 10px; background: #FF5A1F; color: #101418; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600">Get a quote<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
 </nav>
 </div>
 </header>
 
-<section id="top" style="background: #15191E; color: #F4F3EF; border-top: 1px solid #2A3038">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<section style="position: relative; min-height: 820px; overflow: hidden; background: #101418; color: #F2EFE8; display: flex; align-items: flex-end">
+<img class="kb" src="/_blob/23b2d4d62e5675f790ef3b7a55be7766" alt="Injection molding workshop with rows of molding machines" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
+<div aria-hidden="true" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(16,20,24,.25) 0%, rgba(16,20,24,.55) 50%, rgba(16,20,24,.97) 100%)"></div>
+<span style="position: absolute; top: 20px; right: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; background: #FF5A1F; color: #101418; padding: 6px 10px">TEMP PHOTO · REPLACE WITH REAL FACTORY PHOTO</span>
+<div style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px 72px">
+<p class="fade" style="animation-delay: .1s; margin: 0 0 20px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.16em; color: #FF8A5C">CHENGDU, CHINA · SINCE 2005</p>
+<h1 style="margin: 0 0 16px; font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 112px; line-height: .92; letter-spacing: -0.02em; text-transform: uppercase"><span class="ln" style="animation-delay: .25s">JSD</span><span class="ln" style="animation-delay: .4s">Manufacturing</span></h1>
+<p class="fade" style="animation-delay: .65s; margin: 0 0 12px; font-size: 22px; color: #E1E4E7">金尚德模具 · 金尚锦智能 &nbsp;|&nbsp; Molds, molded parts and precision CNC, from drawing to delivery.</p>
+<div class="fade" style="animation-delay: .85s; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; margin-top: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a class="btn-p" href="Quote.dc.html" style="display: inline-flex; align-items: center; gap: 12px; background: #FF5A1F; color: #101418; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Get a quote<svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+<a class="btn-o" href="Main.dc.html#contact" style="display: inline-flex; align-items: center; border: 2px solid #F2EFE8; color: #F2EFE8; text-decoration: none; padding: 16px 28px; font-weight: 600; font-size: 17px; font-family: 'IBM Plex Mono', monospace">[ Contact us ]</a>
+</div>
+<a href="#services" class="bob" style="display: inline-flex; flex-direction: column; align-items: center; gap: 6px; color: #F2EFE8; text-decoration: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em">SCROLL<svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+</div>
+</div>
+</section>
+
+<section id="services" style="background: #F2EFE8">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px 0; text-align: center">
+<p class="pop" style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.16em; color: #B33A0B">WHAT WE DO</p>
+<h2 class="pop" style="margin: 0 auto; font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 64px; line-height: .98; text-transform: uppercase; max-width: 980px">Three workshops. One team. One supplier.</h2>
+</div>
+</section>
+<section style="background: #F2EFE8; color: #101418; overflow: hidden">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div class="sl" style="flex: 1 1 440px; min-width: 0">
+<div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 120px; line-height: .9; color: transparent; -webkit-text-stroke: 2px #FF5A1F">01</div>
+<p style="margin: 18px 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #B33A0B">TOOLING</p>
+<h2 style="margin: 0 0 20px; font-family: 'Archivo', sans-serif; font-stretch: 120%; font-weight: 900; font-size: 54px; line-height: 1; text-transform: uppercase">Mold design</h2>
+<p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: #3A424B; max-width: 520px">From product structure design and DFM review to precision molds built, repaired and maintained in our own mold workshop.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">Structure design</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">DFM review</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">Mold development</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">Mold repair</span></div>
+<a class="btn-d" href="Capabilities.dc.html" style="display: inline-flex; align-items: center; gap: 10px; border: 2px solid #101418; color: #101418; text-decoration: none; padding: 14px 26px; font-weight: 600; font-size: 16px; font-family: 'IBM Plex Mono', monospace">[ Explore tooling → ]</a>
+</div><div class="pop" style="flex: 1 1 520px; min-width: 0; position: relative">
+<img src="/_blob/0e57b360b911c33ce049f52c978f87a9" alt="Mold workshop with machining equipment" style="display: block; width: 100%; height: 460px; object-fit: cover; border: 2px solid #101418">
+<span style="position: absolute; top: -12px; left: -12px; width: 44px; height: 44px; border-top: 4px solid #FF5A1F; border-left: 4px solid #FF5A1F"></span>
+<span style="position: absolute; bottom: 14px; right: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; background: #101418; color: #F2EFE8; padding: 5px 9px">TEMP PHOTO</span>
+</div>
+</div>
+</section>
+<section style="background: #101418; color: #F2EFE8; overflow: hidden">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 64px">
+<div class="pop" style="flex: 1 1 520px; min-width: 0; position: relative">
+<img src="/_blob/cd7a286b759bb8fb89411dca916641eb" alt="Examples of molded electronic and medical housings" style="display: block; width: 100%; height: 460px; object-fit: cover; border: 2px solid #F2EFE8">
+<span style="position: absolute; top: -12px; left: -12px; width: 44px; height: 44px; border-top: 4px solid #FF5A1F; border-left: 4px solid #FF5A1F"></span>
+<span style="position: absolute; bottom: 14px; right: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; background: #101418; color: #F2EFE8; padding: 5px 9px">CAD RENDERS · CONFIRM PERMISSION</span>
+</div><div class="sr" style="flex: 1 1 440px; min-width: 0">
+<div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 120px; line-height: .9; color: transparent; -webkit-text-stroke: 2px #FF5A1F">02</div>
+<p style="margin: 18px 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #FF8A5C">PLASTICS</p>
+<h2 style="margin: 0 0 20px; font-family: 'Archivo', sans-serif; font-stretch: 120%; font-weight: 900; font-size: 54px; line-height: 1; text-transform: uppercase">Injection molding</h2>
+<p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: #C3C9CF; max-width: 520px">Fan blades, impellers and ABS/PC housings, including waterproof, dust-proof enclosures, in small custom runs or stable volume.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #3A424B; padding: 7px 12px">Fan blades</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #3A424B; padding: 7px 12px">ABS/PC housings</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #3A424B; padding: 7px 12px">Medical parts</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #3A424B; padding: 7px 12px">Small batches</span></div>
+<a class="btn-o" href="Products.dc.html" style="display: inline-flex; align-items: center; gap: 10px; border: 2px solid #F2EFE8; color: #F2EFE8; text-decoration: none; padding: 14px 26px; font-weight: 600; font-size: 16px; font-family: 'IBM Plex Mono', monospace">[ See molded parts → ]</a>
+</div>
+</div>
+</section>
+<section style="background: #F2EFE8; color: #101418; overflow: hidden">
+<div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div class="sl" style="flex: 1 1 440px; min-width: 0">
+<div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 120px; line-height: .9; color: transparent; -webkit-text-stroke: 2px #FF5A1F">03</div>
+<p style="margin: 18px 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #B33A0B">METAL</p>
+<h2 style="margin: 0 0 20px; font-family: 'Archivo', sans-serif; font-stretch: 120%; font-weight: 900; font-size: 54px; line-height: 1; text-transform: uppercase">CNC machining</h2>
+<p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: #3A424B; max-width: 520px">Brackets, flanges, bushings and fixtures in 6061 aluminum, 45 steel and stainless steel, with 4-axis machining and anodized finishes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">6061 aluminum</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">Stainless steel</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">4-axis</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; border: 1px solid #B9B4A8; padding: 7px 12px">Anodizing</span></div>
+<a class="btn-d" href="Products.dc.html" style="display: inline-flex; align-items: center; gap: 10px; border: 2px solid #101418; color: #101418; text-decoration: none; padding: 14px 26px; font-weight: 600; font-size: 16px; font-family: 'IBM Plex Mono', monospace">[ See CNC parts → ]</a>
+</div><div class="pop" style="flex: 1 1 520px; min-width: 0; position: relative">
+<img src="/_blob/1bb8829bc730743202784d9fd1562a7e" alt="CNC machining centers in the workshop" style="display: block; width: 100%; height: 460px; object-fit: cover; border: 2px solid #101418">
+<span style="position: absolute; top: -12px; left: -12px; width: 44px; height: 44px; border-top: 4px solid #FF5A1F; border-left: 4px solid #FF5A1F"></span>
+<span style="position: absolute; bottom: 14px; right: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; background: #101418; color: #F2EFE8; padding: 5px 9px">TEMP PHOTO</span>
+</div>
+</div>
+</section>
+
+<section class="rv" aria-label="Key facts" style="max-width: 1280px; margin: 0 auto; padding: 48px 32px 96px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border-top: 2px solid #101418; border-bottom: 2px solid #101418">
+<div style="padding: 32px 24px 32px 0"><div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 56px; line-height: 1">2005</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B; margin-top: 10px">FOUNDED IN CHENGDU</div></div>
+<div style="padding: 32px 24px"><div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 56px; line-height: 1">2,000<span style="font-size: 28px"> m²</span></div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B; margin-top: 10px">PLANT FLOOR</div></div>
+<div style="padding: 32px 24px"><div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 56px; line-height: 1">3</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B; margin-top: 10px">WORKSHOPS: MOLD · INJECTION · CNC</div></div>
+<div style="padding: 32px 0 32px 24px"><div style="font-family: 'Archivo', sans-serif; font-stretch: 125%; font-weight: 900; font-size: 56px; line-height: 1">1</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B; margin-top: 10px">SUPPLIER INSTEAD OF THREE</div></div>
+</div>
+</section>
+
+<section aria-label="Industries" style="background: #FF5A1F; color: #101418; overflow: hidden">
+<div style="display: flex; width: max-content; animation: marq 30s linear infinite"><div style="display: flex; gap: 36px; padding: 28px 18px; font-family: 'Archivo', sans-serif; font-stretch: 115%; font-weight: 800; font-size: 22px; text-transform: uppercase"><span>Automotive</span><span>✕</span><span>Smart electronics</span><span>✕</span><span>Medical devices</span><span>✕</span><span>Cycling &amp; sports</span><span>✕</span><span>Automation &amp; robotics</span><span>✕</span><span>New energy</span><span>✕</span><span>Packaging machinery</span><span>✕</span></div><div aria-hidden="true" style="display: flex; gap: 36px; padding: 28px 18px; font-family: 'Archivo', sans-serif; font-stretch: 115%; font-weight: 800; font-size: 22px; text-transform: uppercase"><span>Automotive</span><span>✕</span><span>Smart electronics</span><span>✕</span><span>Medical devices</span><span>✕</span><span>Cycling &amp; sports</span><span>✕</span><span>Automation &amp; robotics</span><span>✕</span><span>New energy</span><span>✕</span><span>Packaging machinery</span><span>✕</span></div></div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 96px 32px">
+<div class="rv" style="background: #101418; color: #F2EFE8; padding: 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 520px; min-width: 0">
-<p style="margin: 0 0 20px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #F08A5D">MOULD DESIGN · INJECTION MOULDING · CNC MACHINING</p>
-<h1 style="margin: 0 0 24px; font-size: 56px; line-height: 1.08; font-weight: 700; letter-spacing: -0.02em">Injection moulds and precision CNC parts, from drawing to delivery.</h1>
-<p style="margin: 0 0 36px; font-size: 19px; line-height: 1.55; color: #C9CED4; max-width: 560px">We design and build plastic injection moulds, mould your production parts, and machine custom precision components. One team in Chengdu handles drawing review, tooling, machining, finishing and shipment.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#quote" style="background: #C2410C; color: #FFFFFF; text-decoration: none; padding: 16px 28px; font-weight: 600; font-size: 16px; border-radius: 4px">Upload a drawing for a quote</a>
-<a href="#capabilities" style="border: 1px solid #5A626C; color: #F4F3EF; text-decoration: none; padding: 16px 28px; font-weight: 500; font-size: 16px; border-radius: 4px">See capabilities</a>
+<p style="margin: 0 0 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #FF8A5C">REQUEST A QUOTE</p>
+<h2 style="margin: 0 0 16px; font-family: 'Archivo', sans-serif; font-stretch: 118%; font-weight: 850; font-size: 44px; line-height: 1.04; text-transform: uppercase">Send a drawing.<br>Get a review and a price.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3C9CF">STEP, IGES or PDF. NDA available before you share files. Reply within [X] working days.</p>
 </div>
-</div>
-<div role="img" aria-label="Photo placeholder: mould workshop" style="flex: 1 1 420px; min-width: 0; height: 420px; border: 1px dashed #5A626C; border-radius: 6px; background: #1E242B; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; padding: 24px; box-sizing: border-box">
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #A9B0B8">[ REAL PHOTO ]</span>
-<span style="font-size: 16px; color: #D9DDE1">Mould workshop with a finished mould open on the bench</span>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<a class="btn-p" href="Quote.dc.html" style="display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: #FF5A1F; color: #101418; text-decoration: none; padding: 18px 32px; border-radius: 999px; font-weight: 600; font-size: 17px">Start a quote<svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+<a class="btn-o" href="About.dc.html" style="display: inline-flex; align-items: center; justify-content: center; border: 2px solid #F2EFE8; color: #F2EFE8; text-decoration: none; padding: 16px 32px; font-weight: 600; font-size: 16px; font-family: 'IBM Plex Mono', monospace">[ Meet the company ]</a>
 </div>
 </div>
 </section>
 
-<section aria-label="Key facts" style="background: #FFFFFF; border-bottom: 1px solid #DEDBD3">
-<div style="max-width: 1200px; margin: 0 auto; padding: 36px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
-<div><div style="font-size: 34px; font-weight: 700">2005</div><div style="font-size: 15px; color: #4A525B">Founded in Chengdu, Sichuan</div></div>
-<div><div style="font-size: 34px; font-weight: 700">2,000 m²</div><div style="font-size: 15px; color: #4A525B">Plant in Longquanyi Economic Development Zone</div></div>
-<div><div style="font-size: 34px; font-weight: 700">3 workshops</div><div style="font-size: 15px; color: #4A525B">Mould making, injection moulding, CNC machining</div></div>
-<div><div style="font-size: 34px; font-weight: 700">One-stop</div><div style="font-size: 15px; color: #4A525B">From concept and drawing to mould and finished part</div></div>
-</div>
-</section>
-
-<section id="capabilities" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 40px">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #B33A0B">CAPABILITIES</p>
-<h2 style="margin: 0 0 48px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em; max-width: 760px">Everything to take a part from concept to finished goods, under one roof.</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">01</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">Product and mould design</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">Product structure design, design-for-manufacturing review and plastic injection mould design.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add CAD software, mould-flow analysis]</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">02</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">Injection mould making</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">In-house mould manufacturing for housings, covers, fan blades and small structural parts.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add max mould size, steels, typical lead time]</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">03</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">Injection moulding</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">Production moulding of plastic parts, including ABS/PC housings and waterproof, dust-proof enclosures.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add machine tonnage range, materials]</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">04</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">CNC precision machining</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">Custom automation components, jigs and fixtures, and non-standard structural parts in aluminium and steel.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add axes, travel, tightest tolerance]</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">05</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">Heat and surface treatment</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">Quenching and tempering, anodizing and other finishes arranged with your machined parts.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add full finish list]</p>
-</div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B737C; margin-bottom: 16px">06</div>
-<h3 style="margin: 0 0 12px; font-size: 21px">Prototypes to volume</h3>
-<p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3A424B">Samples and short runs to validate a design, then stable volume production from the same team.</p>
-<p style="margin: 0; font-size: 14px; color: #6B737C">[Add minimum order, sample lead time]</p>
+<section id="contact" aria-label="Contact us" style="background: #E7E3DA; border-top: 2px solid #101418">
+<div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #B33A0B">CONTACT US</p>
+<h2 style="margin: 0 0 20px; font-family: 'Archivo', sans-serif; font-stretch: 118%; font-weight: 850; font-size: 44px; line-height: 1.04; text-transform: uppercase">Need parts made? Tell us about your project.</h2>
+<p style="margin: 0 0 32px; font-size: 18px; line-height: 1.6; color: #3A424B">Leave your details and a short description. We'll get back to you within [X] working days to talk through your part, quantities and timing.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px">
+<div style="display: flex; gap: 14px; align-items: center"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; background: #101418; color: #F2EFE8; padding: 5px 9px">TEL</span>+86 139 8009 4019 (also WeChat)</div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; background: #101418; color: #F2EFE8; padding: 5px 9px">MAIL</span>[sales@jsdmanufacturing.com]</div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; background: #101418; color: #F2EFE8; padding: 5px 9px">VISIT</span>No. 889 Wenbai Avenue, Chengdu</div>
 </div>
 </div>
-</section>
-
-<section aria-label="Workshops" style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-<div role="img" aria-label="Photo placeholder: injection moulding workshop" style="height: 260px; border: 1px dashed #9AA1A9; border-radius: 6px; background: #E9E7E1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 20px; box-sizing: border-box"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B">[ REAL PHOTO ]</span><span style="font-size: 15px; color: #15191E">Injection moulding workshop</span></div>
-<div role="img" aria-label="Photo placeholder: CNC machining workshop" style="height: 260px; border: 1px dashed #9AA1A9; border-radius: 6px; background: #E9E7E1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 20px; box-sizing: border-box"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B">[ REAL PHOTO ]</span><span style="font-size: 15px; color: #15191E">CNC machining workshop</span></div>
-<div role="img" aria-label="Photo placeholder: finished parts" style="height: 260px; border: 1px dashed #9AA1A9; border-radius: 6px; background: #E9E7E1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 20px; box-sizing: border-box"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4A525B">[ REAL PHOTO ]</span><span style="font-size: 15px; color: #15191E">Finished moulded and machined parts</span></div>
-</section>
-
-<section id="process" style="background: #15191E; color: #F4F3EF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #F08A5D">HOW AN ORDER RUNS</p>
-<h2 style="margin: 0 0 48px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em; max-width: 760px">Concept, drawing, mould, product. You see every step.</h2>
-<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; border-top: 1px solid #3A424B">
-<li style="padding: 24px 24px 8px 0"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #F08A5D; margin-bottom: 12px">STEP 1</div><h3 style="margin: 0 0 8px; font-size: 19px">Send your files</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED4">3D models and drawings, under NDA if you need one.</p></li>
-<li style="padding: 24px 24px 8px 0"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #F08A5D; margin-bottom: 12px">STEP 2</div><h3 style="margin: 0 0 8px; font-size: 19px">Drawing review and quote</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED4">We check manufacturability and quote tooling and parts.</p></li>
-<li style="padding: 24px 24px 8px 0"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #F08A5D; margin-bottom: 12px">STEP 3</div><h3 style="margin: 0 0 8px; font-size: 19px">Mould and machining</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED4">Weekly progress photos while your tooling is built.</p></li>
-<li style="padding: 24px 24px 8px 0"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #F08A5D; margin-bottom: 12px">STEP 4</div><h3 style="margin: 0 0 8px; font-size: 19px">First samples</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED4">Measured samples shipped to you for approval.</p></li>
-<li style="padding: 24px 0 8px 0"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #F08A5D; margin-bottom: 12px">STEP 5</div><h3 style="margin: 0 0 8px; font-size: 19px">Production and delivery</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED4">Surface treatment, inspection report and shipment.</p></li>
-</ol>
-</div>
-</section>
-
-<section id="industries" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 48px">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #B33A0B">INDUSTRIES</p>
-<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em; max-width: 760px">Supplying innovative companies across hardware sectors.</h2>
-<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Automotive</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Smart electronics and sensors</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Cycling and sports equipment</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Medical devices</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Automation and robotics</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Visual inspection systems</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">New energy tooling</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Packaging machinery</li>
-<li style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px; font-size: 17px; font-weight: 500">Electronics assembly fixtures</li>
-</ul>
-</section>
-
-<section id="quality" style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #B33A0B">QUALITY</p>
-<h2 style="margin: 0 0 20px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">Measured before it ships.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A424B">Every order ships with an inspection report. First samples come with dimensional data so you can approve before production starts.</p>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px"><div style="font-weight: 600; margin-bottom: 4px">Certifications</div><div style="font-size: 15px; color: #6B737C">[Add certificates held, e.g. ISO 9001, with certificate numbers]</div></div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px"><div style="font-weight: 600; margin-bottom: 4px">Measuring equipment</div><div style="font-size: 15px; color: #6B737C">[Add CMM, height gauges, projectors]</div></div>
-<div style="background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 20px 22px"><div style="font-weight: 600; margin-bottom: 4px">Confidentiality</div><div style="font-size: 15px; color: #3A424B">NDA available before you send files. Customer drawings are shared only with the engineers on your project.</div></div>
-</div>
-</section>
-
-<section id="about" style="background: #FFFFFF; border-top: 1px solid #DEDBD3; border-bottom: 1px solid #DEDBD3">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #B33A0B">ABOUT US</p>
-<h2 style="margin: 0 0 20px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">Two companies, one team.</h2>
-</div>
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 17px; line-height: 1.6; color: #3A424B">
-<p style="margin: 0"><strong style="color: #15191E">Chengdu Jinshangde Mould Technology Development Co., Ltd.</strong> was founded in 2005 in the Hangtian Shijia Industrial Park, Chengdu. It integrates product structure design, plastic mould design and manufacturing, and plastic part production.</p>
-<p style="margin: 0"><strong style="color: #15191E">Chengdu Jinshangjin Intelligent Technology Co., Ltd.</strong> was established in 2025 to serve demand for non-standard precision parts in intelligent manufacturing, with custom CNC machining and surface treatment.</p>
-</div>
-</div>
-</section>
-
-<section id="quote" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px">
-<div style="flex: 1 1 360px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #B33A0B">REQUEST A QUOTE</p>
-<h2 style="margin: 0 0 20px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">Send a drawing. Get a review and a price.</h2>
-<p style="margin: 0 0 28px; font-size: 17px; line-height: 1.6; color: #3A424B">Upload STEP, IGES or PDF drawings. We reply with a manufacturability review and quote within [X] working days.</p>
-<div style="font-size: 15px; line-height: 1.8; color: #3A424B">
-<div>Phone / WeChat: +86 139 8009 4019</div>
-<div>Email: [sales@yourdomain.com]</div>
-</div>
-</div>
-<form style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Name<input type="text" style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Company<input type="text" style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Work email<input type="email" style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Service needed<select style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px; background: #FFFFFF"><option>Injection mould</option><option>Moulded parts</option><option>CNC machined parts</option><option>Design and DFM review</option></select></label>
-<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Quantity and material<input type="text" placeholder="e.g. 5,000 pcs per year, ABS" style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px"></label>
-<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Project details<textarea rows="4" style="padding: 12px; border: 1px solid #B9BEC4; border-radius: 4px; font-size: 15px; resize: vertical"></textarea></label>
-<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">CAD files and drawings<input type="file" multiple style="padding: 12px; border: 1px dashed #B9BEC4; border-radius: 4px; font-size: 15px"></label>
-<label style="grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; font-size: 15px"><input type="checkbox" style="width: 20px; height: 20px">Send me an NDA to sign before I share files</label>
-<button type="button" style="grid-column: 1 / -1; background: #C2410C; color: #FFFFFF; border: 0; border-radius: 4px; padding: 16px; font-size: 16px; font-weight: 600; cursor: pointer">Request quote</button>
+<form class="rv" style="flex: 1 1 560px; min-width: 0; background: #FFFFFF; border: 2px solid #101418; padding: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Your name<input type="text" style="padding: 14px; border: 2px solid #101418; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Company<input type="text" style="padding: 14px; border: 2px solid #101418; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Work email<input type="email" style="padding: 14px; border: 2px solid #101418; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Phone (optional)<input type="tel" style="padding: 14px; border: 2px solid #101418; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Country<input type="text" style="padding: 14px; border: 2px solid #101418; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">What do you need?<select style="padding: 14px; border: 2px solid #101418; font-size: 16px; background: #FFFFFF"><option>Injection mold</option><option>Molded plastic parts</option><option>CNC machined parts</option><option>Not sure yet</option></select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Tell us about your project<textarea rows="4" placeholder="Part, material, quantity, timeline" style="padding: 14px; border: 2px solid #101418; font-size: 16px; resize: vertical"></textarea></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Attach a drawing (optional)<input type="file" multiple style="padding: 12px; border: 2px dashed #101418; font-size: 15px; background: #F2EFE8"></label>
+<button class="btn-p" type="button" style="grid-column: 1 / -1; display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: #FF5A1F; color: #101418; border: 0; border-radius: 999px; padding: 18px; font-size: 17px; font-weight: 600; cursor: pointer; font-family: inherit">Send my details<svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
 </form>
+</div>
 </section>
 
-<footer style="background: #15191E; color: #A9B0B8">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.7">
-<div><div style="color: #F4F3EF; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 8px">JINSHANGDE</div><div>No. 889 Wenbai Avenue, Longquanyi District</div><div>Chengdu, Sichuan, China</div></div>
-<div><div>Tel: +86 139 8009 4019</div><div>[sales@yourdomain.com]</div><div>© 2026 Chengdu Jinshangde Mould Technology Development Co., Ltd.</div></div>
+<footer style="background: #101418; color: #A3ABB3">
+<div style="max-width: 1280px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.8">
+<div><div style="color: #F2EFE8; font-family: 'Archivo', sans-serif; font-stretch: 112%; font-weight: 800; margin-bottom: 6px">JSD MANUFACTURING</div><div>No. 889 Wenbai Avenue, Longquanyi District</div><div>Chengdu, Sichuan, China</div></div>
+<div class="nav" style="display: flex; flex-direction: column"><a href="Capabilities.dc.html" style="color: #A3ABB3; text-decoration: none">Capabilities</a><a href="Products.dc.html" style="color: #A3ABB3; text-decoration: none">Products</a><a href="About.dc.html" style="color: #A3ABB3; text-decoration: none">About</a>
+<a href="Main.dc.html#contact" style="color: #D3D7DC; text-decoration: none">Contact</a><a href="Quote.dc.html" style="color: #A3ABB3; text-decoration: none">Get a quote</a></div>
+<div><div>Tel / WeChat: +86 139 8009 4019</div><div>[sales@jsdmanufacturing.com]</div><div>© 2026 Chengdu Jinshangde Mould Technology Development Co., Ltd.</div></div>
 </div>
 </footer>
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4800}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
 class Component extends DCLogic {
 renderVals() {
 return {};
